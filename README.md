@@ -16,6 +16,12 @@ This repository contains a comprehensive toolkit designed to help organizations 
 10. [ISMS Checklists](#10-isms-checklists)
 11. [Internal Audit Plan](#11-internal-audit-plan)
 12. [Return on Investment (ROI) Analysis](#12-return-on-investment-roi-analysis)
+## Weekly drops (portfolio build)
+
+This fork is being improved incrementally with **concise, rephrased templates** to demonstrate practical ISO 27001/27002 implementation work.
+
+- **Week 1 — Annex A.6 People Controls (6.1–6.8):**  
+  `13. Annex A Controls/People Controls` → [Open folder](./13.%20Annex%20A%20Controls/People%20Controls/)
 
 ## Overview
 
